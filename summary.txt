@@ -1,0 +1,5 @@
+Log file: sample_auth.log
+Failed logins: 8
+Unique source IPs with failures: 2
+Flagged IPs (5+ failures): 1
+  203.0.113.5: 6 failures
